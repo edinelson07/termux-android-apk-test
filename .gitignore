@@ -1,0 +1,8 @@
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+wrapper-build.log
+wrapper-exit-code.txt
